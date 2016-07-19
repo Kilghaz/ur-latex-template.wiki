@@ -45,7 +45,7 @@ abgegeben werden müssen.
 
 **img**    
 Zeigt ein Bild an.
-*1* Der Pfad zum Bild
+*1* Der Pfad zum Bild .   
 *2* Die Breite des Bildes (Höhe wird automatisch angepasst)
 
 ## Seminararbeit ##
