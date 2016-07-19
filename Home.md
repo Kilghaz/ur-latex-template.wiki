@@ -1,1 +1,1 @@
-Welcome to the ur-latex-template wiki!
+**[Kommados](https://github.com/Kilghaz/ur-latex-template/wiki/Kommandos)**      
