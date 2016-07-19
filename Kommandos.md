@@ -51,7 +51,7 @@ Zeigt ein Bild an.
 
 ## Seminararbeit ##
 
-**course**
+**course** .   
 Legt den Kurs bzw. das Seminar für den diese Arbeit angefertigt wird fest. 
 
 **dozent**    
