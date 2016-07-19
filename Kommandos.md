@@ -44,7 +44,8 @@ Zitat im Text erzeugt wird. Kann für Literaturrechercheaufgaben verwendet werde
 abgegeben werden müssen.
 
 **img**    
-Zeigt ein Bild an.
+Zeigt ein Bild an.    
+    
 *1* Der Pfad zum Bild .   
 *2* Die Breite des Bildes (Höhe wird automatisch angepasst)
 
